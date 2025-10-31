@@ -1,0 +1,9 @@
+[submodule "micro-spl-gov"]
+	path = micro-spl-gov
+	url = git@github.com:balloteer/micro-spl-gov.git
+[submodule "balloteer-app"]
+	path = balloteer-app
+	url = git@github.com:balloteer/balloteer-app.git
+[submodule "solana-private-votes"]
+	path = solana-private-votes
+	url = git@github.com:balloteer/solana-private-votes.git
